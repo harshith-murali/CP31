@@ -1,0 +1,6 @@
+# compiled binaries (extensionless)
+*
+!*/
+!*.cpp
+!*.md
+!.gitignore
